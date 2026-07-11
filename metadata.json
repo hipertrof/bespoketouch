@@ -1,0 +1,6 @@
+{
+  "name": "BespokeTouch",
+  "description": "Premium Japandi-style digital concierge day-spa check-in application with interactive body mapping and luxury therapist diagnostic panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
